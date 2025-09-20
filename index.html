@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The food Consultants By Rania Ramadan</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="WhatsApp Image 2025-09-18 at 17.19.25_f43263df.jpg">
+<!-- العنوان اللي هيبان -->
+<meta property="og:title" content="The Food Consultants - By Rania Ramadan" />
+
+<!-- الوصف -->
+<meta property="og:description" content="We provide expert food consultancy services to help your business grow." />
+
+<!-- لينك الصورة (اللوجو أو صورة خاصة بالشير) -->
+<meta property="og:image" content="https://yourdomain.com/logo.png" />
+
+<!-- لينك موقعك -->
+<meta property="og:url" content="https://yourdomain.com" />
+
+<!-- نوع المحتوى -->
+<meta property="og:type" content="website" />
+
+<!-- تويتر كارد -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Food Consultants - By Rania Ramadan">
+<meta name="twitter:description" content="We provide expert food consultancy services to help your business grow.">
+<meta name="twitter:image" content="https://yourdomain.com/logo.png">
+
+
+<style>
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: 'Poppins', sans-serif; overflow-x:hidden; background:#fff; color:#333; }
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;   /* المسافة من تحت */
+  left: 20px;     /* بدل right: 20px; */
+  background-color: #032b32;
+  color: white;
+  font-size: 30px;
+  padding: 15px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 999;
+  animation: floatUpDown 2s infinite;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1); /* تكبر شوية عند الهوفر */
+  background-color: #20b954;
+}
+
+/* حركة الطلوع والنزول */
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 70px;
+  background: #fff;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+  height: 90px;
+  position: relative;
+}
+
+/* Logo */
+.logo img { height:100px; width:; }
+
+/* Nav desktop */
+nav#navbar {
+  display: flex;
+  gap: 40px;
+}
+
+nav#navbar a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 17px;
+  position: relative;
+  transition: color 0.3s;
+}
+
+nav#navbar a:hover { color: #0d2873; }
+nav#navbar a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -6px;
+  background: #0d2873;
+  transition: width 0.3s ease-in-out;
+}
+nav#navbar a:hover::after { width: 100%; }
+
+/* Lang & Contact buttons */
+.lang-contact {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.lang-btn {
+  background: #fff;
+  color: #0d2873;
+  border: 2px solid #0d2873;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.lang-btn:hover { background: #0d2873; color:#fff; }
+
+.contact-btn {
+  background: #0d2873;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+.contact-btn:hover { opacity: 0.9; }
+
+/* Hamburger Menu */
+.hamburgers {
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.hamburger {
+  cursor: pointer;
+  padding-bottom: 3px;
+  position: relative;
+}
+
+.hamburger input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+  opacity: 0;
+  z-index: 2;
+}
+
+.bar {
+  display: block;
+  width: 30px;
+  height: 3px;
+  margin: 6px auto;
+  border-radius: 40px;
+  transition: all 0.3s cubic-bezier(0.37, -1.11, 0.79, 2.02);
+  background-color: #0d2873;
+}
+
+.hamburger input:checked ~ .bar:nth-child(2) {
+  transform: translateY(9.5px) rotate(45deg);
+}
+
+.hamburger input:checked ~ .bar:nth-child(3) {
+  opacity: 0;
+}
+
+.hamburger input:checked ~ .bar:nth-child(4) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top:0;
+  right: -250px;
+  width: 250px;
+  height: 100%;
+  background: #0d2873;
+  color: #fff;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: right 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Close button sidebar */
+.sidebar .close-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #fff;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.4);
+  opacity:0;
+  visibility:hidden;
+  transition: opacity 0.3s ease;
+  z-index: 900;
+}
+
+.overlay.active {
+  opacity:1;
+  visibility: visible;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px;
+  background: #0d2873;
+  color: white;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 { font-size: 40px; margin-bottom: 25px; line-height: 1.4; }
+.hero-text p { font-size: 18px; margin-bottom: 25px; line-height: 1.6; color:#f1f1f1; }
+.hero-text button {
+  background: transparent;
+  border: 2px solid white;
+  color:white;
+  padding:12px 24px;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+.hero-text button:hover { background:white; color:#0d2873; }
+
+.hero-image img { max-width:380px; border-radius:12px; }
+
+/* Circle */
+.circle {
+  position: absolute;
+  top:50%;
+  right:70px;
+  width:450px;
+  height:450px;
+  border-radius:50%;
+  background: rgba(255,255,255,0.08);
+  transform: translateY(-50%);
+  z-index:0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav#navbar { display: none; }
+  .hamburgers { display: flex; }
+  header { padding: 15px 20px; }
+}
+/* يخلي البوكسات والصور تتظبط مع حجم الشاشة */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  font-family: "Cairo", sans-serif; /* خط عربي نظيف */
+  line-height: 1.6;
+}
+
+/* يخلي الكونتينر الأساسي مرن */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+/* الهيدر */
+header {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+/* اللوجو */
+.logo img {
+  height: 100px;
+  width: auto;
+}
+
+/* الروابط */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+/* زرار المينيو */
+.menu-toggle {
+  font-size: 32px;
+  cursor: pointer;
+  display: none;
+}
+
+/* نسخة الموبايل */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding: 15px;
+  }
+  header {
+  display: flex;
+  justify-content: space-between; /* اللوجو شمال + الأيقونات يمين */
+  align-items: center;
+  padding: 15px 25px;
+  background: #fff;
+}
+
+.logo img {
+  height: 50px; /* صغر/كبر الصورة حسب مقاسك */
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* مسافة بين الواتساب والمنيو */
+  font-size: 24px;
+  color: #002060; /* الأزرق الغامق */
+}
+
+.icons a {
+  color: #002060; /* اللون الأخضر بتاع واتساب */
+  text-decoration: none;
+}
+
+.icons a:hover {
+  opacity: 0.8;
+}
+
+.menu {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 20px;
+}
+
+.menu span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: #002060;
+  border-radius: 5px;
+}
+
+.logo img {
+    height: 160px; /* اللوجو الكبير في الموبايل */
+  }
+
+  .logo {
+    margin-bottom: 0px;
+    text-align: center;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+.sidebar.active {
+  right: 0; /* يخلي السايد بار يظهر */
+}
+
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+</style>
+  </head>
+     <body>
+
+  <header>
+   <div class="logo">
+     <img src="WhatsApp Image 2025-09-18 at 17.19.25_f43263df.jpg" alt="Chef Rania Logo">
+        </div>
+
+  <nav id="navbar">
+    <a href="#">Home</a>
+      <a href="#">About</a>
+       <a href="#">Services</a>
+         <a href="#">Products</a>
+  </nav>
+
+     <div class="lang-contact">
+    
+      
+           </div>
+<div class="icons">
+    <!-- أيقونة واتساب -->
+<a href="https://wa.me/201061819639" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+
+<!-- Hamburger Menu -->
+<div class="hamburgers">
+  <label class="hamburger">
+    <input type="checkbox" id="menu-checkbox"/>
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </label>
+</div>
+</header>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+  <button class="close-btn" id="close-btn">×</button>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#" class="contact-btn">Contact Us</a>
+</div>
+
+                                        <section class="hero">
+                                                 <div class="hero-text">
+
+                                                  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colored Letters</title>
+<!-- استدعاء الفونتات -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Knowledge:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  h1 {
+    font-family: 'Knowledge', 'DM Sans', sans-serif; /* الفونت الأساسي Knowledge واحتياطي DM Sans */
+    font-size: 2rem;
+  }
+  .red {
+    color: red;
+  }
+</style>
+</head>
+<body>
+
+<h1 id="myHeading">Grow your culinary business with Chef Rania’s expertise</h1>
+
+<script>
+  const heading = document.getElementById("myHeading");
+  const text = heading.textContent;
+  const redLetters = ["o", "R",]; // الحروف اللي هتبقى حمراء
+  let newText = "";
+
+  for (let char of text) {
+    if (redLetters.includes(char)) {
+      newText += `<span class="red">${char}</span>`;
+    } else {
+      newText += char;
+    }
+  }
+
+  heading.innerHTML = newText;
+</script>
+<script>
+  const menuCheckbox = document.getElementById("menu-checkbox");
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("overlay");
+  const closeBtn = document.getElementById("close-btn");
+
+  // فتح وغلق السايد بار بالـ checkbox
+  menuCheckbox.addEventListener("change", () => {
+    if (menuCheckbox.checked) {
+      sidebar.classList.add("active");
+      overlay.classList.add("active");
+    } else {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("active");
+    }
+  });
+
+  // زر الإغلاق
+  closeBtn.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    menuCheckbox.checked = false;
+  });
+
+  // الضغط على الخلفية (Overlay)
+  overlay.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    menuCheckbox.checked = false;
+  });
+</script>
+
+</body>
+</html>
+
+
+                                                             <p>Take control of your restaurant’s financial success – book your consultation today to maximize profits and reduce costs.</p>
+                                                                   <button>Book Your Consultation</button>
+                                                                       </div>
+                                                                         <div class="hero-image"></div>
+                                                                              <div class="circle"></div>
+                                                                                </section>
+<section class="counters-section">
+  <div class="counters-container">
+    <div class="counter-item">
+      <div class="icon-circle"><i class="fas fa-award"></i></div>
+      <div class="counter-content">
+        <div class="counter" data-target="30">0</div>
+        <div class="counter-label">Years of Experience</div>
+      </div>
+    </div>
+
+    <div class="counter-item">
+      <div class="icon-circle"><i class="fas fa-comments"></i></div>
+      <div class="counter-content">
+        <div class="counter" data-target="3">0</div>
+        <div class="counter-label">Types of Consultations<br>That Can Guarantee Success</div>
+      </div>
+    </div>
+
+    <div class="counter-item">
+      <div class="icon-circle"><i class="fas fa-users"></i></div>
+      <div class="counter-content">
+        <div class="counter" data-target="300">0</div>
+        <div class="counter-label">Beneficials Over The<br>Course of 14 Years</div>
+      </div>
+    </div>
+
+    <div class="counter-item">
+      <div class="icon-circle"><i class="fas fa-play-circle"></i></div>
+      <div class="counter-content">
+        <div class="counter" data-target="4">0</div>
+        <div class="counter-label">Professional Training<br>Courses</div>
+      </div>
+    </div>
+
+    <div class="counter-item">
+      <div class="icon-circle"><i class="fas fa-certificate"></i></div>
+      <div class="counter-content">
+        <div class="counter" data-target="30">0</div>
+        <div class="counter-label">Awards and Recognitions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.counters-section {
+  background: #cccccc; /* السماوي */
+  padding: 50px 20px;
+}
+.counters-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.counter-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #002060;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-circle i {
+  font-size: 28px;
+  color: #002060;
+}
+.counter {
+  font-size: 28px;
+  font-weight: bold;
+  color: #002060;
+}
+.counter::before {
+  content: "+";
+}
+.counter-label {
+  font-size: 14px;
+  color: #002060;
+  line-height: 1.4;
+}
+/* حاوية السليدر */
+.why-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  gap: 20px;               /* المسافة بين البطاقات */
+  padding: 20px 10px;
+}
+
+/* إخفاء شريط التمرير */
+.why-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* كل بطاقة (الصندوق الذي فيه الصورة والنص) */
+.why-slider > .elementor-widget-image-box {
+  flex: 0 0 300px;          /* عرض ثابت لكل بطاقة */
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+.why-slider > .elementor-widget-image-box:hover {
+  transform: translateY(-6px);
+}
+
+/* الصورة داخل كل بطاقة */
+.why-slider .elementor-image-box-img img {
+  max-width: 70px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+/* العناوين والنص */
+.why-slider .elementor-image-box-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+.why-slider .elementor-image-box-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666;
+}
+
+/* أزرار التحكم (اختياري – إذا أردت أزرار يمين/يسار) */
+.slider-controls {
+  position: relative;
+  width: 100%;
+  margin-top: 10px;
+  text-align: center;
+}
+.slider-button {
+  display: inline-block;
+  background: #222;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 4px;
+  margin: 0 5px;
+  cursor: pointer;
+  user-select: none;
+}
+.slider-button:hover {
+  background: #555;
+}
+
+/* نقاط التصفح (dots) */
+.slider-dots {
+  text-align: center;
+  margin-top: 15px;
+}
+.slider-dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  background: #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.slider-dots span.active {
+  background: #333;
+}
+
+/* جعل السليدر يعرض أكثر من بطاقة على الشاشات الكبيرة */
+@media (min-width: 768px) {
+  .why-slider > .elementor-widget-image-box {
+    flex: 0 0 260px;
+  }
+}
+@media (min-width: 1024px) {
+  .why-slider > .elementor-widget-image-box {
+    flex: 0 0 240px;
+  }
+}
+/* تنسيق العنوان الرئيسي فقط */
+.elementor-heading-title {
+  font-size: 32px;          /* حجم الخط */
+  font-weight: 700;         /* سماكة الخط */
+  text-align: center;       /* توسيط النص */
+  color: #002060;              /* لون أساسي داكن */
+  margin-bottom: 25px;      /* مسافة أسفل العنوان */
+  text-transform: capitalize; /* أول حرف كبير */
+  position: relative;       /* لإضافة خط زخرفي */
+}
+
+/* خط زخرفي أسفل العنوان */
+.elementor-heading-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #002060;      /* لون ذهبي */
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* نص زر Elementor بإطار وتأثير */
+.elementor-button .elementor-button-text {
+  display: inline-block;          /* ضروري لإظهار الإطار */
+  font-size: 20px;
+  font-weight: 700;
+  color: #002060;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 10px 25px;             /* مسافة داخلية للإطار */
+  border: 2px solid #002060;      /* الإطار الذهبي */
+  border-radius: 12px;            /* زوايا دائرية */
+  position: relative;
+  background: transparent;        /* خلفية شفافة */
+  transition: all 0.4s ease;
+}
+
+/* خط متحرك تحت النص */
+.elementor-button .elementor-button-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: #002060;
+  transition: width 0.4s ease;
+}
+
+/* تأثير التحويم */
+.elementor-button:hover .elementor-button-text {
+  color: #d4a017;                 /* لون النص يتحول */
+  background: rgba(212,160,23,0.1); /* لمسة خلفية خفيفة */
+  border-color: #7f7f80;          /* تأكيد اللون */
+}
+
+.elementor-button:hover .elementor-button-text::after {
+  width: 100%;                    /* يظهر الخط بالكامل */
+}
+.my-slider {
+  width: 100%;
+  overflow: hidden;
+}
+.my-slider .swiper-slide {
+  text-align: center;
+  padding: 20px;
+}
+.swiper-pagination-bullet {
+  background: #d4a017; /* لون الشرط */
+  opacity: 0.6;
+}
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+</style>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      const counter = entry.target.querySelector('.counter');
+      if(!counter.dataset.started){
+        counter.dataset.started = true;
+        const target = +counter.getAttribute('data-target');
+        let count = 0;
+        const increment = target / 200;
+        const updateCount = () => {
+          count += increment;
+          if(count < target){
+            counter.innerText = Math.ceil(count);
+            requestAnimationFrame(updateCount);
+          } else {
+            counter.innerText = target;
+          }
+        };
+        updateCount();
+      }
+    }
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.counter-item').forEach(item => observer.observe(item));
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+ <div class="elementor-element elementor-element-7894cab e-flex e-con-boxed e-con e-parent" data-id="7894cab" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+                            <div class="e-con-inner">
+                                <div class="elementor-element elementor-element-d7310c7 elementor-invisible elementor-widget elementor-widget-heading" data-id="d7310c7" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="heading.default">
+                                    <div class="elementor-widget-container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Choose Chef Rania</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Knowledge:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+      margin: 0;
+      padding: 40px;
+      background: #fff;
+    }
+
+    h2 {
+      font-family: 'Knowledge', 'DM Sans', sans-serif;
+      font-size: 2.2rem;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .red {
+      color: red;
+    }
+
+    .swiper {
+      width: 100%;
+      max-width: 1100px;
+      margin: auto;
+      padding-bottom: 50px;
+    }
+
+    .swiper-slide {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .swiper-slide:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .swiper-slide img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 15px;
+      filter: invert(17%) sepia(88%) saturate(300%) hue-rotate(190deg) brightness(90%) contrast(90%);
+      /* ده بيدي لون كحلي موحد لكل الايقونات */
+    }
+
+    .swiper-slide h3 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      font-family: 'Knowledge', 'DM Sans', sans-serif;
+    }
+
+    .swiper-slide p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    /* النقاط (dots) */
+    .swiper-pagination-bullet {
+      background: #001f54;
+      opacity: 0.6;
+    }
+    .swiper-pagination-bullet-active {
+      background: #001f54;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+<h2 id="mainHeading">WHY CHOOSE CHEF RANIA?</h2>
+
+<!-- Swiper Slider -->
+<div class="swiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide">
+      <img src="https://img.icons8.com/ios-filled/100/money-bag.png" alt="Save Money">
+      <h3 id="card1">Save up to 150,000 AED</h3>
+      <p>A client was able to save 150,000 AED in six weeks thanks to Chef Rania’s insights.</p>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://img.icons8.com/ios-filled/100/chef-hat.png" alt="Experience">
+      <h3 id="card2">30+ Years Experience</h3>
+      <p>Chef Rania has extensive consulting & culinary management expertise.</p>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://img.icons8.com/ios-filled/100/teamwork.png" alt="Consulting">
+      <h3 id="card3">Tailored Consultations</h3>
+      <p>Customized strategies to boost profits, efficiency, and quality.</p>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://img.icons8.com/ios-filled/100/business-report.png" alt="Studies">
+      <h3 id="card4">Feasibility Studies</h3>
+      <p>Realistic market analysis to support smart, data-driven decisions.</p>
+    </div>
+  </div>
+  <!-- Pagination -->
+  <div class="swiper-pagination"></div>
+</div>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'DM Sans', sans-serif;
+      background: #f7f7f7;
+    }
+
+    .section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* الزرار */
+    .divider-btn {
+      position: relative;
+      padding: 18px 45px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(45deg, #001f54, #004aad);
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: all 0.4s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .divider-btn::before {
+      content: "";
+      position: absolute;
+      top: 0; left: -100%;
+      width: 100%;
+      height: 100%;
+      background: rgba(255,255,255,0.2);
+      transform: skewX(-30deg);
+      transition: 0.5s;
+    }
+
+    .divider-btn:hover::before {
+      left: 200%;
+    }
+
+    .divider-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <
+  <!-- زرار فاصل -->
+  <div style="text-align:center; margin:40px 0;">
+    <a href="#nextSection">
+      <button class="divider-btn">Explore More ↓</button>
+    </a>
+  </div>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  // تلوين الحروف الحمراء
+  function colorizeText(id, redLetters) {
+    const el = document.getElementById(id);
+    const text = el.textContent;
+    let newText = "";
+    for (let char of text) {
+      if (redLetters.includes(char)) {
+        newText += `<span class="red">${char}</span>`;
+      } else {
+        newText += char;
+      }
+    }
+    el.innerHTML = newText;
+  }
+
+  colorizeText("mainHeading", ["C", "R"]);
+  colorizeText("card1", ["S"]);
+  colorizeText("card2", ["E"]);
+  colorizeText("card3", ["T"]);
+  colorizeText("card4", ["F"]);
+
+  // Swiper Init
+  const swiper = new Swiper('.swiper', {
+    loop: true,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    slidesPerView: 3,
+    spaceBetween: 25,
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      0: { slidesPerView: 1 },
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+</script>
+
+</body>
+</html>
+
+                                
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Rania Ramadan</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Knowledge:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #fff;
+    color: #222;
+    line-height: 1.7;
+    padding: 60px 20px;
+  }
+
+  #about-founder {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .text-content {
+    flex: 1;
+  }
+
+  h2 {
+    font-family: 'Knowledge', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #222;
+    position: relative;
+  }
+
+  h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #e63946;
+    margin-top: 6px;
+    border-radius: 2px;
+  }
+
+  p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #444;
+    text-align: justify;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+
+  li {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  .red {
+    color: #e63946;
+    font-weight: 700;
+  }
+
+  .coach-image {
+    flex: 0 0 320px;
+    border-radius: 14px;
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  }
+
+  @media (max-width: 900px) {
+    #about-founder {
+      flex-direction: column-reverse;
+      gap: 30px;
+    }
+    .coach-image {
+      width: 100%;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    h2 {
+      font-size: 1.7rem;
+    }
+    p, li {
+      font-size: 1rem;
+    }
+  }
+ .image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 280px;  /* حجم مناسب */
+  margin: 0 auto;
+}
+
+.coach-image {
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+/* الإطار الخلفي (Brush Circle Effect) */
+.image-wrapper::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  width: 110%;
+  height: 110%;
+  background: url('brush.png') no-repeat center/contain;
+  z-index: 1;
+}
+
+/* للموبايل */
+@media (max-width: 768px) {
+  .image-wrapper {
+    max-width: 180px;
+  }
+}
+/* عشان نضمن إن الصفحة كلها تبقى متجاوبة */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* يمنع السحب يمين وشمال */
+}
+
+/* الهيدر */
+header, nav {
+  max-width: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  box-sizing: border-box;
+}
+
+/* اللوجو */
+.logo img {
+  max-width: 120px;
+  height: auto;
+}
+
+/* الهيرو سيكشن */
+.hero {
+  width: 100%;
+  padding: 50px 20px;
+  background: #0a2a66; /* الكحلي */
+  color: white;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+.hero p {
+  font-size: 1rem;
+  margin: 15px 0;
+}
+
+.hero button {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: white;
+  color: #0a2a66;
+}
+
+/* زرار واتساب */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 14px;
+  border-radius: 50%;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ميديا كويري للموبايل */
+@media (max-width: 768px) {
+  nav ul {
+    display: none; /* نخفي اللينكات ونخليها منيو موبايل */
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+
+  .hero button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+/* اللوجو */
+.logo img {
+  max-width: 180px; /* يكبر على الديسكتوب */
+  height: auto;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+  .logo img {
+    max-width: 140px; /* يكبر شوية في الموبايل */
+  }
+}
+
+
+
+</style>
+</head>
+<body>
+
+<div id="about-founder">
+
+  <div class="text-content">
+
+    <h2 id="mainTitle">Meet Rania Ramadan – Your Culinary Business Expert</h2>
+
+    <p id="introParagraph">
+      Rania Ramadan is a professional growth expert in the culinary field. As a Food & Beverage Manager and Consultant, she leverages her holistic knowledge to enhance kitchen operations, focusing on food preparation, purchasing, and team leadership. She prioritizes maintaining health and safety standards while optimizing efficiency through effective scheduling and production goal-setting. Her expertise in negotiating with suppliers ensures favorable terms and pricing, directly contributing to profitability. Additionally, she is dedicated to staff development by conducting performance evaluations and organizing training sessions, fostering a skilled and motivated team that can innovate and grow with future culinary trends.
+    </p>
+
+    <h2 id="certTitle">Certifications & Education</h2>
+
+    <ul id="certList">
+      <li>Bachelor's degree in Accounting – Faculty of Commerce, Cairo University, 2011</li>
+      <li>Certified Chef from City and Guild – 2016</li>
+      <li>Diploma in Culinary Art Level 1 & 2 – Culinary Art Training Center</li>
+      <li>Certified in Oriental Pastry – Culinary Art Training Center</li>
+      <li>Certified in Total Quality Management</li>
+      <li>Certified in Food Safety Management in Catering – BEMCON, UK</li>
+      <li>Certified in ISO 9001:2015 Awareness Course</li>
+      <li>Certified in Lean Manufacturing Principles and Tools</li>
+      <li>Certified in HACCP – Hazard Analysis and Critical Control Point in Catering</li>
+      <li>Certified in Good Manufacturing Practice (GMP) and Food Safety Management System</li>
+      <li>Project Management – ESLSCA University, Egypt</li>
+    </ul>
+
+  </div>
+
+
+<div class="image-wrapper">
+  <img src="https://i.postimg.cc/pd5JL2Zb/ranya-ramdan.jpg" alt="الشيف ماجد الصباغ" class="coach-image">
+</div>
+
+</div>
+
+<script>
+  // يخلي أول حرف من كل كلمة باللون الأحمر في الـ H2
+  function highlightH2Letters(elementId) {
+    const el = document.getElementById(elementId);
+    if (!el) return;
+
+    el.innerHTML = el.textContent.split(" ").map(word => 
+      word.length > 0 ? `<span class="red">${word[0]}</span>${word.slice(1)}` : word
+    ).join(" ");
+  }
+
+  highlightH2Letters("mainTitle");
+  highlightH2Letters("certTitle");
+</script>
+
+</body>
+</html>
+
+
+                                                                                    <script>
+                                                                                    const checkbox = document.getElementById("menu-checkbox");
+                                                                                    const sidebar = document.getElementById("sidebar");
+                                                                                   const overlay = document.getElementById("overlay");
+                                                                                    const closeBtn = document.getElementById("close-btn");
+
+function openSidebar() {
+  sidebar.style.right = '0';
+  overlay.classList.add('active');
+}
+
+function closeSidebar() {
+  sidebar.style.right = '-250px';
+  overlay.classList.remove('active');
+  checkbox.checked = false;
+}
+
+// فتح وإغلاق عند الهامبرجر
+checkbox.addEventListener("change", () => {
+  if (checkbox.checked) openSidebar();
+  else closeSidebar();
+});
+
+// زر الإغلاق داخل الشريط
+closeBtn.addEventListener("click", closeSidebar);
+
+// إغلاق عند الضغط على الخلفية المظللة
+overlay.addEventListener("click", closeSidebar);
+</script>
+<a href="https://wa.me/201061819639" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<script>
+function scrollWhy(dir){
+  document.querySelector('.why-slider')
+    .scrollBy({left: dir * 320, behavior:'smooth'});
+}
+</script>
+<script>
+  const menuCheckbox = document.getElementById("menu-checkbox");
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("overlay");
+  const closeBtn = document.getElementById("close-btn");
+
+  // لما نضغط على الهامبورجر (checkbox)
+  menuCheckbox.addEventListener("change", function() {
+    if (this.checked) {
+      sidebar.style.right = "0";
+      overlay.classList.add("active");
+    } else {
+      sidebar.style.right = "-250px";
+      overlay.classList.remove("active");
+    }
+  });
+
+  // قفل من زر ×
+  closeBtn.addEventListener("click", () => {
+    sidebar.style.right = "-250px";
+    overlay.classList.remove("active");
+    menuCheckbox.checked = false;
+  });
+
+  // قفل من overlay
+  overlay.addEventListener("click", () => {
+    sidebar.style.right = "-250px";
+    overlay.classList.remove("active");
+    menuCheckbox.checked = false;
+  });
+</script>
+<script>
+  const menuCheckbox = document.getElementById("menu-checkbox");
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("overlay");
+  const closeBtn = document.getElementById("close-btn");
+
+  // فتح السايدبار
+  menuCheckbox.addEventListener("change", () => {
+    if (menuCheckbox.checked) {
+      sidebar.classList.add("active");
+      overlay.classList.add("active");
+    } else {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("active");
+    }
+  });
+
+  // زرار الإغلاق
+  closeBtn.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    menuCheckbox.checked = false;
+  });
+
+  // لما تدوس على الخلفية السودا (overlay)
+  overlay.addEventListener("click", () => {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    menuCheckbox.checked = false;
+  });
+</script>
+
+</body>
+</html>
